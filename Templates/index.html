@@ -1,0 +1,106 @@
+{% extends 'base.html' %}
+
+{% block titulo %}Inicio{% endblock %}
+
+{% block contenido %}
+
+<!-- Carousel -->
+<div id="carouselExample" class="carousel slide" data-bs-ride="carousel" data-bs-interval="2000">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="{{ url_for('static', filename='imajen1.jpg') }}" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="{{ url_for('static', filename='imagen2.jpg') }}" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="{{ url_for('static', filename='imagen3.jpg') }}" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+    <span class="visually-hidden">Anterior</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+    <span class="visually-hidden">Siguiente</span>
+  </button>
+</div>
+
+<!-- Información -->
+<div class="container mt-5">
+  <h2 class="text-center mb-4">INFORMACIÓN</h2>
+  <div class="row">
+    <div class="col-sm-4">
+      <div class="card shadow-sm">
+        <div class="card-body">
+          <h5 class="card-title">Curso de senderismo</h5>
+          <p class="card-text">visitas a reservas naturales, avistamiento de aves, recorridos sostenibles.</p>
+          <p class="card-text">valoramos y protegemos las tradiciones locales..</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-sm-4">
+      <div class="card shadow-sm">
+        <div class="card-body">
+          <h5 class="card-title">Curso de habilidades</h5>
+          <p class="card-text">degustaciones, clases de cocina típica, visitas a mercados tradicionales..</p>
+          <p class="card-text">Ideal para quienes quieren crear nuevas aventuras.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-sm-4">
+      <div class="card shadow-sm">
+        <div class="card-body">
+          <h5 class="card-title">quienes somos</h5>
+          <p class="card-text">Somos una agencia de turismo dedicada a crear experiencias únicas para viajeros nacionales e internacionales. Nuestro objetivo es mostrar la riqueza cultural, natural e histórica de [tu país o región], ofreciendo recorridos seguros, organizados y adaptados a las necesidades de cada cliente.</p>
+          <p class="card-text">Perfecto para principiantes o quienes quieren expandirsu conocimiento .</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Servicios -->
+<div class="container mt-5">
+  <h2 class="text-center mb-4">SERVICIOS</h2>
+  <div class="row">
+    <div class="col-sm-4">
+      <div class="card h-100 shadow-sm">
+        <img src="{{ url_for('static', filename='send4.png') }}" class="card-img-top" alt="Web">
+        <div class="card-body">
+          <h5 class="card-title">tours </h5>
+          <p class="card-text">Diseñamos experiencias a medida según intereses: aventura, descanso, gastronomía o cultura.</p>
+          <a href="#" class="btn btn-primary">Ver más</a>
+        </div>
+      </div>
+    </div>
+    <div class="col-sm-4">
+      <div class="card h-100 shadow-sm">
+        <img src="{{ url_for('static', filename='imajen5.jpg') }}" class="card-img-top" alt="Productos">
+        <div class="card-body">
+          <h5 class="card-title"> Reservas</h5>
+          <p class="card-text">Coordinación con hoteles, hostales y eco-lodges.
+
+Opciones para todos los presupuestos.
+          </p>
+          <a href="#" class="btn btn-primary">Ver más</a>
+        </div>
+      </div>
+    </div>
+    <div class="col-sm-4">
+      <div class="card h-100 shadow-sm">
+        <img src="{{ url_for('static', filename='imajen6.jpg') }}" class="card-img-top" alt="Cursos">
+        <div class="card-body">
+          <h5 class="card-title">Trasnportes</h5>
+          <p class="card-text">Traslados privados o colectivos desde aeropuertos, hoteles y destinos turísticos.
+
+Vehículos cómodos y seguros.</p>
+          <a href="#" class="btn btn-primary">Ver más</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+{% endblock %}

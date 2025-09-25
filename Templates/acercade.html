@@ -1,0 +1,106 @@
+{% extends 'base.html' %}
+
+{% block titulo %}Acerca de{% endblock %}
+
+{% block contenido %}
+
+<!-- Encabezado con imagen -->
+<div class="container mt-5">
+  <div class="text-center">
+    <img src="{{ url_for('static', filename='send4.jpg') }}" 
+         class="img-fluid rounded shadow-sm mb-4" 
+         alt="send4 - la aventura nos espera" 
+         style="max-height: 150px; object-fit: cover;">
+  </div>
+  <h2 class="text-center mb-4">ViveNica Tours</h2>
+  <p class="text-center">
+    En <strong>ViveNica Tours</strong> Brindar experiencias turísticas memorables, al estilo de las grandes historias de anime.  
+    Nuestra academia combina la pasión por la <strong>informática</strong>  energía del 
+    <strong>viaje y conocimiento</strong>, y estrategias.  
+  </p>
+</div>
+
+<!-- Misión, Visión, Objetivo -->
+<div class="container mt-5">
+  <div class="row text-center">
+    <div class="col-sm-4">
+      <div class="card h-100 shadow-sm">
+        <div class="card-body">
+          <h5 class="card-title">Misión</h5>
+          <p class="card-text">
+            Forjar a la próxima generación de <strong>aventureros</strong>, brindando 
+            conocimientos de manera divertida .
+        
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="col-sm-4">
+      <div class="card h-100 shadow-sm">
+        <div class="card-body">
+          <h5 class="card-title">Visión</h5>
+          <p class="card-text">
+            Ser reconocidos como una emopresa  donde puedas conocer nuevos lugares
+            <strong>aventura </strong>. Un lugares magicos descubrir
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="col-sm-4">
+      <div class="card h-100 shadow-sm">
+        <div class="card-body">
+          <h5 class="card-title">Objetivo</h5>
+          <p class="card-text">
+            Ofrecer nuevas aventuras <strong> y brindar experiencias turísticas memorables</strong>, que te den felicidad
+            
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Valores -->
+<div class="container mt-5">
+  <h2 class="text-center mb-4">NUESTROS VALORES</h2>
+  <div class="row text-center">
+    <div class="col-sm-3">
+      <div class="card shadow-sm">
+        <img src="{{ url_for('static', filename='innovacion1.jpg') }}" class="card-img-top" alt="Innovación">
+        <div class="card-body">
+          <h5 class="card-title">Innovación</h5>
+          <p class="card-text">felicidad en tus viaje y seguridad en tu destino</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-sm-3">
+      <div class="card shadow-sm">
+        <img src="{{ url_for('static', filename='compromiso.jpg') }}" class="card-img-top" alt="Compromiso">
+        <div class="card-body">
+          <h5 class="card-title">Compromiso</h5>
+          <p class="card-text">Acompañamos a vivir una nueva experiencia.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-sm-3">
+      <div class="card shadow-sm">
+        <img src="{{ url_for('static', filename='accesibilidad.jpg') }}" class="card-img-top" alt="Accesibilidad">
+        <div class="card-body">
+          <h5 class="card-title">Accesibilidad</h5>
+          <p class="card-text">recorridos por sitios históricos, museos, pueblos y tradiciones locales..</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-sm-3">
+      <div class="card shadow-sm">
+        <img src="{{ url_for('static', filename='eficiencia.jpg') }}" class="card-img-top" alt="Eficiencia">
+        <div class="card-body">
+          <h5 class="card-title">Eficiencia</h5>
+          <p class="card-text">ofrecemos actividades creativas y experiencias personalizadas.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+{% endblock %}
